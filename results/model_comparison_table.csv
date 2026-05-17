@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Activation Function,Epochs,Batch Size,Accuracy
+Experiment 1,"16,8",relu,50,8,96%
+Experiment 2,"32,16",relu,100,16,98%
+Experiment 3,"16,8",tanh,50,8,94%
